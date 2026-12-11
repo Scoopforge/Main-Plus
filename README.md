@@ -121,5 +121,6 @@ scoop config aria2-min-split-size 4M
 |               [tola](https://github.com/tola-rs/tola-ssg)               |    Rust    |       ✓       |
 |              [typdiff](https://github.com/sou1118/typdiff)              |    Rust    |       ✓       |
 |          [typst-ts](https://myriad-dreamin.github.io/typst.ts)          | Typescript |       ✓       |
+|               [weavon](https://github.com/weavon/weavon)                |    Rust    |       ✓       |
 |         [wthrr](https://github.com/ttytm/wthrr-the-weathercrab)         |    Rust    |       ✓       |
 |               [yutu](https://github.com/eat-pray-ai/yutu)               |     Go     |       ✓       |
