@@ -96,6 +96,7 @@ scoop config aria2-min-split-size 4M
 |                      [feynman](https://feynman.is)                      |   Python   |       ✓       |
 |               [gauth](https://github.com/pcarrier/gauth)                |     Go     |       ✓       |
 |             [gotmail](https://github.com/ivaquero/gotmail)              |     Go     |       ✓       |
+|                [grit](https://github.com/ivaquero/grit)                 |     Go     |       ✓       |
 |             [hunming](https://github.com/ivaquero/hunming)              |    Rust    |       ✓       |
 |         [json-tui](https://github.com/ArthurSonzogni/json-tui)          |    C++     |       ✓       |
 |             [kungfig](https://github.com/ivaquero/kungfig)              |    Rust    |       ✓       |
