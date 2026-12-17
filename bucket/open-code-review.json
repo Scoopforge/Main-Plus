@@ -1,12 +1,12 @@
 {
-    "version": "1.14.14",
+    "version": "1.14.15",
     "description": "A hybrid architecture code review tool",
     "homepage": "https://open-codereview.ai/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/alibaba/open-code-review/releases/download/v1.14.14/opencodereview-windows-amd64.exe#/opencodereview.exe",
-            "hash": "b89eace5488701bcaf221c69f59fdaf14896ae745fce1282d86d338f9af55034"
+            "url": "https://github.com/alibaba/open-code-review/releases/download/v1.14.15/opencodereview-windows-amd64.exe#/opencodereview.exe",
+            "hash": "96cdae41ce861a9e9136cf3adc9b248652c38dfd8d7ce336b5d9af29b41bd9fd"
         }
     },
     "bin": [
