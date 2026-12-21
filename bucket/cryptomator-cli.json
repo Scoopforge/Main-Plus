@@ -1,10 +1,10 @@
 {
-    "version": "0.7.0",
+    "version": "0.7.1",
     "homepage": "https://github.com/cryptomator/cli",
     "description": "Cryptomator Command-Line Interface",
     "license": "AGPL-3.0",
-    "url": "https://github.com/cryptomator/cli/releases/download/0.7.0/cryptomator-cli-0.7.0-win-x64.zip",
-    "hash": "abda47043d1e5d912cb2db4ea91d99e56f0f060ad457ab6aeac51d7c412104b9",
+    "url": "https://github.com/cryptomator/cli/releases/download/0.7.1/cryptomator-cli-0.7.1-win-x64.zip",
+    "hash": "1ebefd92fa95000aa5ad735c5c2ae7e778806caa9f3dc223ab5bcef87ae40446",
     "extract_dir": "cryptomator-cli",
     "bin": "cryptomator-cli.exe",
     "checkver": "github",
