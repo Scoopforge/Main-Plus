@@ -91,7 +91,8 @@ scoop config aria2-min-split-size 4M
 |            [choose](https://github.com/theryangeary/choose)             |    Rust    |       ✓       |
 |                   [commix](https://commixproject.com)                   |   Python   |       ✓       |
 |          [cryptomator-cli](https://github.com/cryptomator/cli)          |    Java    |       ✓       |
-|          [cxx2flow](https://github.com/Enter-tainer/cxx2flow)           |    Rust    |       ✓       |
+|          [cxx2flow](https://github.com/Enter-tainer/cxx2flow)           |    Rust    |               |
+|         [douk](https://github.com/JoeanAmier/TikTokDownloader)          | JavaScript |       ✓       |
 | [excalidraw-converter](https://github.com/sindrel/excalidraw-converter) |     Go     |       ✓       |
 |                      [feynman](https://feynman.is)                      |   Python   |       ✓       |
 |               [gauth](https://github.com/pcarrier/gauth)                |     Go     |       ✓       |
